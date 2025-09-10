@@ -14,7 +14,7 @@ const MainPostCard = ({
   image,
   date,
   category,
-  height = "h-full",
+  height = "h-100%",
 }: Props) => {
   return (
     <div className="relative h-full rounded-sm overflow-hidden">
